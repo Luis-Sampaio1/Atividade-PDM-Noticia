@@ -25,11 +25,11 @@ export default function Details() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, padding: 20, backgroundColor: '#f8f9fa' },
+  container: { flex: 1, padding: 20, backgroundColor: '#658C58' },
   image: { width: '100%', height: 250, borderRadius: 12, marginBottom: 15 },
   title: { fontSize: 26, fontWeight: 'bold', textAlign: 'center', marginVertical: 10, color: '#222' },
-  source: { fontSize: 14, color: '#777', textAlign: 'center', marginBottom: 15, fontStyle: 'italic' },
-  content: { fontSize: 16, lineHeight: 24, color: '#444', textAlign: 'justify', marginBottom: 20 },
+  source: { fontSize: 14, color: '#090909ff', textAlign: 'center', marginBottom: 15, fontStyle: 'italic' },
+  content: { fontSize: 16, lineHeight: 24, color: '#080808ff', textAlign: 'justify', marginBottom: 20 },
   button: { backgroundColor: '#343434ff', padding: 15, borderRadius: 8, alignItems: 'center', shadowColor: '#000', shadowOpacity: 0.1, elevation: 2 },
   buttonText: { color: '#fff', fontSize: 16, fontWeight: 'bold' },
 });

@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_KEY = 'f630ea65a6d340cb8c705652c2441a36';
+const API_KEY = '612cea7e84564fa68665436d13b3d60b';
 const BASE_URL = 'https://newsapi.org/v2/everything';
 
 export default class NewsRepository {

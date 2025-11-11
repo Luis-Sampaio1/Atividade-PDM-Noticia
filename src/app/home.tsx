@@ -44,10 +44,10 @@ export default function Home() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, padding: 15, backgroundColor: '#f8f9fa' },
+  container: { flex: 1, padding: 15, backgroundColor: '#658C58' },
   searchContainer: { flexDirection: 'row', marginBottom: 15 },
-  searchInput: { flex: 1, borderWidth: 1, borderColor: '#ccc', padding: 12, borderRadius: 8, backgroundColor: '#fff' },
-  searchButton: { backgroundColor: '#343434ff', padding: 12, borderRadius: 8, marginLeft: 10, alignItems: 'center' },
+  searchInput: { flex: 1, borderWidth: 1, borderColor: '#ccccccff', padding: 12, borderRadius: 8, backgroundColor: '#ffffffff' },
+  searchButton: { backgroundColor: '#5f74aaff', padding: 12, borderRadius: 8, marginLeft: 10, alignItems: 'center' },
   searchButtonText: { color: '#fff', fontWeight: 'bold' },
   listContent: { paddingBottom: 20 },
   separator: { height: 10 },

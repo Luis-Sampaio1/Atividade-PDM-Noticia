@@ -34,9 +34,9 @@ export default function Index() {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, justifyContent: 'center', padding: 20, backgroundColor: '#f8f9fa' },
-  input: { borderWidth: 1, borderColor: '#ccc', padding: 12, marginBottom: 15, borderRadius: 8, backgroundColor: '#fff' },
-  loginButton: { backgroundColor: '#343434ff', padding: 15, borderRadius: 8, alignItems: 'center', shadowColor: '#000', shadowOpacity: 0.1, elevation: 2 },  // Cor azul, sombra suave
+  container: { flex: 1, justifyContent: 'center', padding: 20, backgroundColor: '#658C58' },
+  input: { borderWidth: 1, borderColor: '#ccccccff', padding: 12, marginBottom: 15, borderRadius: 8, backgroundColor: '#fff' },
+  loginButton: { backgroundColor: '#4E6688', padding: 15, borderRadius: 8, alignItems: 'center', shadowColor: '#000', shadowOpacity: 0.1, elevation: 2 },  // Cor azul, sombra suave
   buttonText: { color: '#fff', fontSize: 16, fontWeight: 'bold' },
   error: { color: 'red', marginTop: 15, textAlign: 'center' },
   loading: { textAlign: 'center', marginTop: 20, fontSize: 16 },
